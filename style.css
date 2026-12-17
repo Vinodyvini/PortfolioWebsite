@@ -166,6 +166,36 @@ footer {
     font-size: 0.95em;
 }
 
+.dashboard-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+}
+
+.gallery-item {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    background-color: #e0e0e0;
+}
+
+.gallery-caption {
+    padding: 6px 8px;
+    font-size: 0.85em;
+    color: #555;
+    font-weight: bold;
+}
+
 .achievement-list {
     list-style: none;
     padding: 0;
