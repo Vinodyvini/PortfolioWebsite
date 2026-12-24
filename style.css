@@ -227,3 +227,48 @@ footer {
 .education-item:last-child {
     border-bottom: none;
 }
+
+/* MDL / Vizexperts experience header with top-right image badge */
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.experience-header-text {
+    flex: 1;
+}
+
+.experience-header-badge {
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.mdl-badge-img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 8px;
+    border: 2px solid #1565c0;
+    background: #fff;
+    display: block;
+}
+
+.mdl-badge-label {
+    font-size: 0.75em;
+    font-weight: bold;
+    color: #1565c0;
+    margin-top: 4px;
+    line-height: 1.4;
+}
+
+.mdl-highlight {
+    background: #e3f2fd;
+    border-left: 4px solid #1565c0;
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    font-size: 0.95em;
+}
